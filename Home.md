@@ -1,4 +1,4 @@
-     #Attention Mechanism
+
 # Self-Attention: In a transformer-based model, self-attention enables the network to capture the relationships between different words 
      #Parallelization
      #Transformer Blocks: The transformer architecture consists of a stack of multiple layers called "transformer blocks." Each transformer 
