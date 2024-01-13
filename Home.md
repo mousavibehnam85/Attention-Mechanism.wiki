@@ -82,7 +82,7 @@
     
         for step, batch in enumerate(train_dataloader):
          batch_inputs, batch_attention_masks, batch_labels = batch 
-   # here batch is to remind that the data comes in 16 data batches otherwise the data we get is the train_dataset which here it is 3D
+     # here batch is to remind that the data comes in 16 data batches otherwise the data we get is the train_dataset which here it is 3D
         #you can write something else instead of batch.... like output
         
          optimizer.zero_grad()##This function sets the gradients of all the model parameters to zero.
